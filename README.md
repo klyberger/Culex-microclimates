@@ -20,7 +20,7 @@ Weather station temperature observations with timestamps matching the HOBO deplo
 species_canopy.csv
 Lookup table linking HOBO loggers to mosquito species identity, canopy cover percentage, and species specific thermal maxima.
 
-These files must include the following variables:
+These files include the following variables:
 
 HOBO data: hobo_number, Site_Number, Date_Time, Temperature
 
@@ -29,9 +29,6 @@ Weather data: Date_Time, Temperature
 Species and habitat data: hobo_number, species, percent_cover, therm_max
 
 Required R Packages
-
-The workflow uses the following libraries:
-
 tidyverse
 lubridate
 patchwork
